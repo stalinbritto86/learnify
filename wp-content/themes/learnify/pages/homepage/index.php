@@ -409,7 +409,7 @@ $title = isset($publications_data['title']) ? $publications_data['title'] : 'Lor
 $publications = isset($publications_data['items']) ? $publications_data['items'] : array();
 ?>
 
-<section id="home-publications" style="background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('<?php echo home_url('/') . 'media/images/home-carousel_1.webp' ?>;">
+<section id="home-publications" style="background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('<?php echo home_url('media/images/home-carousel_1.webp'); ?>');">
     <div class="container">
         <div class="row align-items-center">
             <div class="sec-head dark">
