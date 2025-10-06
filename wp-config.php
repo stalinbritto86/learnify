@@ -23,7 +23,7 @@
 define( 'DB_NAME', 'u434983961_learnify' );
 
 /** Database username */
-define( 'DB_USER', 'root' );
+define( 'DB_USER', 'u434983961_learnify' );
 
 /** Database password */
 define( 'DB_PASSWORD', 'learnify_DB_2025' );
