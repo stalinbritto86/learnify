@@ -20,13 +20,13 @@
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'learnify_main' );
+define( 'DB_NAME', 'u434983961_learnify' );
 
 /** Database username */
 define( 'DB_USER', 'root' );
 
 /** Database password */
-define( 'DB_PASSWORD', '' );
+define( 'DB_PASSWORD', 'learnify_DB_2025' );
 
 /** Database hostname */
 define( 'DB_HOST', 'localhost' );
