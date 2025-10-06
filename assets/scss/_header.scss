@@ -1,0 +1,468 @@
+// header
+
+@import 'variables';
+
+header.computer-header {
+    position: relative;
+    z-index: 5;
+    height: 80px;
+    max-height: 80px;
+    padding: 12px 0 0 !important;
+    min-width: 1400px;
+
+    .navbar {
+        height: 80px;
+        background: #fff;
+    }
+
+    .navbar-brand img {
+        width: auto;
+        height: 36px;
+        margin-top: -6px;
+        margin-left: 80px;
+    }
+
+    #navbarNav {
+        margin-right: 100px;
+
+        ul {
+            cursor: pointer;
+
+            li {
+                margin-left: 36px !important;
+                padding: 0;
+
+                a {
+                    position: relative;
+                    padding: 0 !important;
+                    font: 600 17px/1.4em $font_1;
+                    color: $color_2;
+                    text-transform: uppercase;
+
+                    i.ri {
+                        position: relative;
+                        right: 10px;
+                        top: 5px;
+                        font-size: 21px;
+                    }
+
+                    &.search {
+                        i.ri {
+                            position: relative;
+                            top: 2px;
+                        }
+                    }
+
+                    &:has(i.ri) {
+                        margin-right: 15px;
+                    }
+
+                    &:hover {
+                        color: $theme_color_1 !important;
+                    }
+
+                    &.active {
+                        color: $theme_color_1;
+                    }
+                }
+
+                &.dropdown {
+                    position: initial;
+
+                    .dropdown-content {
+                        position: absolute;
+                        z-index: 1;
+                        width: 100%;
+                        height: auto;
+                        top: 49px;
+                        left: 0;
+                        cursor: pointer;
+                        word-wrap: normal;
+                        overflow: hidden;
+                        border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+                        box-shadow: 0 4px 4px -4px rgba(128, 128, 128, 0.6);
+                        display: none;
+
+                        .box {
+                            position: relative;
+                            top: 29px;
+                            min-height: 400px;
+                            background-color: #fff;
+                            border: 1px solid rgba(128, 128, 128, 0.1);
+                            padding: 0 0.5rem;
+
+                            .left {
+                                background: rgba(11, 116, 137, 0.08) !important;
+                                padding: 40px 0 0;
+
+                                .tab {
+                                    padding-left: 80px;
+
+                                    .nav-tabs {
+                                        border: none;
+                                    }
+
+                                    button {
+                                        display: block;
+                                        background: inherit;
+                                        border: none;
+                                        outline: none;
+                                        text-align: left;
+                                        cursor: pointer;
+                                        transition: 0.3s;
+                                        width: 100%;
+                                        margin-bottom: 10px;
+                                        padding: 20px 0 5px 60px;
+                                        border-radius: 0px;
+
+
+                                        p {
+                                            font: 700 15px/1.4em $font_1;
+                                            color: $color_1;
+                                        }
+
+                                        &:hover {
+                                            p {
+                                                color: $theme_color_1;
+                                                transition: 0.3s;
+                                            }
+                                        }
+
+                                        &.active {
+                                            background: #fff;
+
+                                            p {
+                                                color: $theme_color_1;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            .right {
+                                position: relative;
+                                box-sizing: border-box;
+                                overflow: hidden;
+                                height: 540px;
+                                float: left;
+                                border-left: none;
+                                transition: 0.3s;
+                                padding: 100px 80px 50px 50px;
+
+                                a:has(button) {
+                                    position: static;
+
+                                    .learn-more {
+                                        position: absolute;
+                                        top: 30px;
+                                        left: 50%;
+                                        -webkit-transform: translateX(-50%);
+                                        transform: translateX(-50%);
+                                        background: $theme_color_1;
+                                        border-radius: 4px !important;
+                                        padding: 1px 0 3px !important;
+                                        border: 1px solid rgba(255, 255, 255, 0.2) !important;
+                                        font: 700 15px $font_1;
+                                        height: 42px;
+                                        width: 180px;
+                                        color: #fff;
+
+                                        &:hover {
+                                            background: $theme_color_1 !important;
+                                            color: #fff !important;
+                                            transition: 0.3s;
+                                        }
+
+                                        &:after {
+                                            background-color: $theme_color_1;
+                                            content: '';
+                                            display: block;
+                                            width: 100%;
+                                            height: 42px;
+                                            position: absolute;
+                                            top: -2px;
+                                            left: 0;
+                                            border-radius: 4px;
+                                            animation-name: blink;
+                                            animation-duration: 1.4s;
+                                            animation-iteration-count: infinite;
+                                            animation-direction: alternate-reverse;
+                                            // animation-timing-function: cubic-bezier(1, 0, 0, 1);
+                                            animation-timing-function: cubic-bezier(0.19, 1, 0.22, 1);
+                                        }
+
+                                        i {
+                                            position: absolute;
+                                            top: 12px;
+                                            right: 25px;
+                                            font-size: 18px;
+                                        }
+                                    }
+                                }
+
+                                a {
+                                    text-decoration: none;
+
+                                    &:after {
+                                        display: none;
+                                    }
+                                }
+
+                                .box-inner {
+                                    border-radius: 4px;
+                                    padding: 20px 0 5px;
+                                    margin-bottom: 10px;
+
+                                    p {
+                                        font: 700 15px/1.4em $font_1;
+                                        color: $color_1;
+                                    }
+
+                                    img {
+                                        width: auto;
+                                        height: 40px;
+                                        margin-bottom: 15px;
+                                        opacity: 0.8;
+                                        //filter: invert(27%) sepia(39%) saturate(3764%) hue-rotate(167deg) brightness(80%) contrast(91%);
+                                    }
+
+                                    &:hover {
+                                        background: rgba(11, 116, 137, 0.08) !important;
+
+                                        p {
+                                            color: $theme_color_1;
+                                            transition: 0.3s;
+                                        }
+
+                                        img {
+                                            opacity: 1;
+                                            transition: 0.3s;
+                                            //filter: invert(27%) sepia(39%) saturate(3764%) hue-rotate(167deg) brightness(80%) contrast(91%);
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    &:hover {
+                        transition: 0.3s;
+
+                        a {
+                            color: $color_1;
+                        }
+                    }
+
+                    i.ri {
+                        position: absolute;
+                        top: 2px;
+                        right: -25px;
+                        font-size: 24px;
+                        font-weight: 400;
+                    }
+                }
+
+            }
+        }
+    }
+
+    .top-bar1{
+        position: relative;
+        background: $theme_color_1;
+        height: 50px;
+        width: 100%;
+        margin-top: -12px;
+
+        .left{
+            position: absolute;
+            left: 50px;
+            top: 12px;
+
+            span{
+                font: 400 16px $font_1;
+                color: #fff;
+                margin-right: 20px;
+            }
+
+            i{
+                font-size: 18px;
+            }
+
+            a{
+                color: #fff;
+                text-decoration: none;
+            }
+        }
+
+        .right{
+            position: absolute;
+            right: 50px;
+            top: 12px;
+
+            span{
+                font: 400 16px $font_1;
+                color: #fff;
+                margin-left: 20px;
+
+                i{
+                    margin-left: 10px;
+                }
+            }
+
+            i{
+                font-size: 18px;
+            }
+
+            a{
+                color: #fff;
+                text-decoration: none;
+            }
+        }
+    }
+}
+
+header.mobile-header {
+    position: relative;
+    width: 100%;
+    z-index: 9;
+    height: 61px;
+
+    .navbar {
+        height: 61px;
+        border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+        box-shadow: 0px 4px 4px -4px rgba(128, 128, 128, 0.6);
+        background: #fff;
+    }
+
+    .container {
+        max-width: 100%;
+        padding: 0 5px;
+        margin: 0;
+    }
+
+    .row {
+        position: relative;
+        float: left;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    a.menu-btn {
+        position: absolute;
+        width: 50px;
+        top: -2px;
+        right: -5px;
+        padding: 0;
+        font-size: 24px;
+        text-decoration: none;
+
+        i {
+            position: relative;
+            left: 10px;
+            top: 0;
+            color: #333;
+        }
+    }
+
+
+    img {
+        position: absolute;
+        width: 160px;
+        top: 0;
+        left: 10px;
+    }
+
+    .offcanvas {
+        width: 80% !important;
+        padding: 0 !important;
+
+        .offcanvas-header {
+            height: 61px;
+            border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+        }
+
+        .offcanvas-body {
+            padding: 5px 0 0;
+        }
+
+        h5#offcanvasLeftLabel {
+            position: relative;
+            top: 8px;
+            font: 500 18px/1.4em $font_1;
+            color: #333;
+        }
+
+        button {
+            position: absolute;
+            height: 38px;
+            width: 40px;
+            background: none;
+            border: none;
+            outline: none;
+            border-radius: 0;
+            top: 12px;
+            right: 5px;
+
+            i {
+                color: #333;
+                font-size: 21px;
+            }
+        }
+
+        ul.menu li {
+
+            ul li {
+                height: auto;
+            }
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            cursor: pointer;
+
+            i {
+                position: relative;
+                font-size: 18px;
+                top: 4px;
+                color: #555;
+                right: 10px;
+
+                &:hover {
+                    color: $theme_color_1;
+                }
+            }
+
+            .active a {
+                color: $theme_color_1;
+            }
+        }
+
+        nav>ul>li {
+            display: inline-block;
+            padding: 0 2px;
+        }
+
+        nav ul li {
+            position: relative;
+            padding: 0;
+            margin: 10px 0 0 25px;
+        }
+
+        nav>ul>li>a {
+            position: relative;
+            display: block;
+            font: 500 13px $font_1;
+            text-transform: uppercase;
+            color: #333;
+            text-decoration: none;
+            margin: 0;
+        }
+
+        .header-scroll.scrolled {
+            transition: background-color 220ms linear;
+            box-shadow: 0px 4px 4px -4px rgba(128, 128, 128, 0.6);
+        }
+    }
+}

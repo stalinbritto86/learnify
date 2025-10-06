@@ -1,0 +1,47 @@
+.btn_1 {
+    background: $theme_color_1;
+    color: #fff;
+    font: 400 17px $font_1;
+    padding: 14px 36px;
+    border: none;
+    outline: none;
+
+    &:hover {
+        background: $theme_color_1;
+    }
+}
+
+.sec-head {
+
+    h2 {
+        position: relative;
+        font: 800 20px/1.2em $font_1;
+        color: $color_2;
+        margin-bottom: 30px;
+
+        &:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 50px;
+            height: 3px;
+            background: $theme_color_1;
+        }
+    }
+
+    h5 {
+        font: 900 45px/1.3em $font_1;
+        color: $color_1;
+        margin-bottom: 30px;
+    }
+
+    &.dark {
+
+        h2,
+        h5 {
+            color: #fff;
+        }
+    }
+
+}

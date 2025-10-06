@@ -1,0 +1,164 @@
+@import 'variables';
+
+/* Medium devices (landscape tablets, 960px and up) */
+@media only screen and (max-width: 960px) {
+
+    header {
+        ul {
+            margin: 0 !important
+        }
+    }
+
+    footer {
+        padding: 80px 0 0 !important;
+
+        .box1 {
+            margin-bottom: 50px;
+        }
+
+        .box2,
+        .box3,
+        .box4 {
+            padding-left: 0 !important;
+            margin-bottom: 50px;
+        }
+
+        .copyrights {
+            margin-top: 0 !important;
+        }
+    }
+
+    #home-clients {
+        padding: 80px 0 !important;
+
+        img {
+            margin-bottom: 50px;
+        }
+    }
+
+    #home-latest-news {
+        padding: 80px 0 !important;
+
+        .box {
+            position: relative;
+            margin-bottom: 50px;
+
+            .img-cont {
+                position: relative !important;
+                width: 100% !important;
+                height: 300px !important;
+                margin-bottom: 20px;
+            }
+        }
+
+        .content {
+            padding-left: 0 !important;
+        }
+
+    }
+
+    #home-publications {
+        padding: 80px 0 !important;
+
+        .box {
+            padding-right: 0 !important;
+            margin-bottom: 80px;
+        }
+    }
+
+    #home-featured-teachers {
+        padding: 80px 0 !important;
+
+        .left {
+            padding-right: 0 !important;
+            margin-bottom: 50px;
+        }
+    }
+
+    #home-our-courses {
+        padding: 80px 0 !important;
+
+        .box {
+            margin-bottom: 50px;
+        }
+    }
+
+    #home-apply-course {
+        padding: 80px 10px !important;
+
+        .left {
+            margin-bottom: 50px;
+        }
+
+        .right,
+        .left {
+            border-radius: 10px;
+        }
+    }
+
+    #home-about {
+        padding: 80px 0 !important;
+
+        .left {
+            padding-right: 0 !important;
+            margin-bottom: 50px;
+        }
+
+        .right {
+            .box {
+                padding: 30px !important;
+            }
+        }
+    }
+
+    #home-carousel {
+
+        .carousel-item {
+            height: 600px !important;
+
+            img {
+                height: 600px !important;
+            }
+        }
+
+        .content {
+
+            h2 {
+                padding-right: 0 !important;
+            }
+
+            p {
+                padding-right: 0 !important;
+            }
+
+            .btn_1 {
+                margin-right: 0 !important;
+                margin-bottom: 10px;
+            }
+        }
+    }
+
+    .carousel-control-prev {
+        top: 88% !important;
+        left: 20px !important;
+    }
+
+    .carousel-control-next {
+        top: 88% !important;
+        right: 20px !important;
+    }
+}
+
+
+@media only screen and (max-width: 680px) {
+
+    #home-carousel {
+        .carousel-item {
+            height: calc(100vh - 80px) !important;
+
+            img {
+                height: 100vh !important;
+            }
+        }
+    }
+}
